@@ -46,8 +46,6 @@ Using lifestyle features only (no earlier grades), R2 was just 0.11.
 
 ## What I learned
 
-## What I learned
-
 - Checking the data before modelling matters. 38 students had a final grade of 0 and 0 recorded absences, which confused the models, so I compared results with and without them.
 - Earlier grades (G1 and G2) predicted the final grade much better than lifestyle factors alone: R2 was about 0.78 to 0.86 with them and only 0.11 without.
 - A single train/test split can be misleading. The Decision Tree scored 0.794 on one split but only 0.706 under 5-fold cross-validation.
