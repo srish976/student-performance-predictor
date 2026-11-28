@@ -22,7 +22,6 @@ Machine Learning Repository.
 | Linear Regression | 0.780 | 0.808 |
 | Decision Tree | 0.794 | 0.706 |
 | Random Forest | 0.856 | 0.837 |
-
 Using lifestyle features only (no earlier grades), R2 was just 0.11.
 
 ## Key findings
